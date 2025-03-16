@@ -1,1 +1,1 @@
-# [Wobuloscope](https://github.com/magnetoField/hs3-electronics-101/wiki/Wobuloscope)
+1. [Wobuloscope](https://github.com/magnetoField/hs3-electronics-101/wiki/Wobuloscope)
