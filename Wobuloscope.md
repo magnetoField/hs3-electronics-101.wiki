@@ -1,0 +1,1 @@
+Wobulscope to urządzenie pozwalające na badanie charakterystyk częstotliwościowych układów elektronicznych.
